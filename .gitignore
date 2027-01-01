@@ -1,0 +1,7 @@
+build/
+*.o
+*.hi
+expense-tracker
+expense-tracker.exe
+reports/*.txt
+*.tmp

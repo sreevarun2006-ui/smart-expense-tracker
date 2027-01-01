@@ -1,0 +1,53 @@
+id,date,amount,type,category,description
+1,01-08-2026,50000.00,Income,Salary,August salary
+2,05-08-2026,12000.00,Expense,Rent,August rent
+3,07-08-2026,1200.00,Expense,Food,Weekly groceries
+4,10-08-2026,1850.00,Expense,Utilities,Electricity bill
+5,12-08-2026,500.00,Expense,Transport,Metro card recharge
+6,14-08-2026,900.00,Expense,Food,Weekly groceries
+7,16-08-2026,800.00,Expense,Entertainment,Movie night
+8,18-08-2026,2000.00,Expense,Shopping,T-shirts
+9,21-08-2026,1100.00,Expense,Food,Weekly groceries
+10,23-08-2026,600.00,Expense,Health,Pharmacy
+11,25-08-2026,500.00,Expense,Transport,Cab to airport
+12,28-08-2026,1000.00,Expense,Food,Weekly groceries
+13,01-09-2026,50000.00,Income,Salary,September salary
+14,05-09-2026,12000.00,Expense,Rent,September rent
+15,06-09-2026,1000.00,Expense,Food,Weekly groceries
+16,09-09-2026,1950.00,Expense,Utilities,Electricity bill
+17,11-09-2026,3000.00,Expense,Education,Online Haskell course
+18,13-09-2026,1300.00,Expense,Food,Weekly groceries
+19,15-09-2026,6000.00,Income,Freelance,Logo design project
+20,17-09-2026,1500.00,Expense,Shopping,Running shoes
+21,19-09-2026,1200.00,Expense,Entertainment,Concert tickets
+22,20-09-2026,900.00,Expense,Food,Weekly groceries
+23,24-09-2026,1000.00,Expense,Transport,Metro card recharge
+24,27-09-2026,1100.00,Expense,Food,Weekly groceries
+25,01-10-2026,50000.00,Income,Salary,October salary
+26,05-10-2026,12000.00,Expense,Rent,October rent
+27,06-10-2026,1150.00,Expense,Food,Weekly groceries
+28,09-10-2026,2100.00,Expense,Utilities,Electricity bill
+29,12-10-2026,950.00,Expense,Food,Weekly groceries
+30,14-10-2026,1500.00,Expense,Health,Doctor consultation
+31,18-10-2026,2500.00,Expense,Shopping,Diwali gifts
+32,19-10-2026,1200.00,Expense,Food,Weekly groceries
+33,22-10-2026,900.00,Expense,Entertainment,Streaming subscriptions
+34,25-10-2026,1500.00,Expense,Transport,Train tickets home
+35,27-10-2026,1000.00,Expense,Food,Weekly groceries
+36,01-11-2026,50000.00,Income,Salary,November salary
+37,05-11-2026,12000.00,Expense,Rent,November rent
+38,06-11-2026,1100.00,Expense,Food,Weekly groceries
+39,08-11-2026,2000.00,Expense,Utilities,Electricity bill
+40,10-11-2026,3500.00,Expense,Shopping,Winter jacket
+41,12-11-2026,1000.00,Expense,Food,Weekly groceries
+42,14-11-2026,8000.00,Income,Freelance,Website project
+43,15-11-2026,4800.00,Expense,Food,Birthday party catering
+44,16-11-2026,500.00,Expense,Transport,Metro card recharge
+45,18-11-2026,2500.00,Expense,Shopping,Phone accessories
+46,19-11-2026,1200.00,Expense,Food,Weekly groceries
+47,21-11-2026,1000.00,Expense,Entertainment,Bowling with friends
+48,22-11-2026,1000.00,Expense,Transport,Cab rides
+49,24-11-2026,3500.00,Expense,Shopping,Formal shoes
+50,26-11-2026,950.00,Expense,Food,Weekly groceries
+51,28-11-2026,1050.00,Expense,Food,Weekly groceries
+52,29-11-2026,600.00,Expense,Health,Pharmacy
