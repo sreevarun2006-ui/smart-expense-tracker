@@ -259,3 +259,7 @@ functions pure.
 | Windows blocks `expense-tracker.exe` ("Application Control policy") | Run without the .exe: `runghc -isrc src/Main.hs` |
 | Web app on Windows: errors mentioning `WSAStartup`, `socket` or `ws2_32` | Start it with `-lws2_32` exactly as shown, or use `start-web.bat` |
 | "address already in use" when starting the web app | Another copy is running; close it, or start on another port: `... WebServer.hs 9000` |
+
+## License
+
+Released under the [MIT License](LICENSE).
